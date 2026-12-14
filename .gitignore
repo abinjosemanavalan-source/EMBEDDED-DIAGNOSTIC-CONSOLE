@@ -1,0 +1,15 @@
+@"
+# Compiled executables and object files
+*.exe
+*.o
+*.obj
+
+# Runtime logs
+logs/*.txt
+
+# IDE and system files
+.vscode/
+*.user
+.DS_Store
+Thumbs.db
+"@ | Set-Content .gitignore
